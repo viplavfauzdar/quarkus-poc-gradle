@@ -1,0 +1,30 @@
+# Logs
+logs/
+*.log
+
+# Operating system
+.DS_Store
+
+# Environment files
+.env
+.env.*
+
+# Build output
+build/
+**/build/
+bin/
+out/
+.gradle/
+
+# IDE and tooling
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.factorypath
+.vscode/
+
+# Quarkus tooling
+.quarkus/
+target/
